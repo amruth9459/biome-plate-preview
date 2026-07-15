@@ -3042,5 +3042,11 @@ async function boot(){
 }
 boot();
 </script>
+<!-- PREVIEW-ONLY fit override: the panel is native 1080x1920 (scale 1, centered), but on
+     phone/desktop viewports the stage's translate(-50%,-50%)+scale mis-centers off-screen so
+     taps miss the buttons. This re-centers with a top-left origin + explicit translate. No-op
+     at native res. Not in the production file. -->
+<style>#app.portrait{left:0!important;top:0!important;transform-origin:top left!important;transform:translate(var(--ptx,0),var(--pty,0)) scale(var(--fit,1))!important}</style>
+<script>(function(){function fit2(){var a=document.getElementById('app');if(!a)return;var s=Math.min(window.innerWidth/1080,window.innerHeight/1920);a.style.setProperty('--fit',s.toFixed(4));a.style.setProperty('--ptx',((window.innerWidth-1080*s)/2).toFixed(1)+'px');a.style.setProperty('--pty',((window.innerHeight-1920*s)/2).toFixed(1)+'px');}window.addEventListener('resize',fit2);window.addEventListener('orientationchange',fit2);fit2();setTimeout(fit2,300);setTimeout(fit2,1200);})();</script>
 </body>
 </html>
