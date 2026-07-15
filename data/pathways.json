@@ -1,0 +1,204 @@
+{
+ "concept": {
+  "title": "The Functional Plate",
+  "tagline": "Every dish designed with purpose",
+  "lede": "A modern dining concept where every dish is designed with purpose — so your meal is not only delicious, but intentionally supportive of how you want to feel.",
+  "principles": [
+   [
+    "Choose your wellness pathway",
+    "Energy, immunity, gut health, recovery, or another goal for the day."
+   ],
+   [
+    "Build your meal around it",
+    "Every dish you select — from soup to dessert — stays aligned to that pathway."
+   ],
+   [
+    "Enjoy mindful portions",
+    "Mains are portion-controlled at 150–300 kcal, with condiments kept under 60."
+   ],
+   [
+    "Eat clean, feel good",
+    "Dishes are made with whole, minimally processed ingredients."
+   ]
+  ]
+ },
+ "pathways": [
+  {
+   "n": 1,
+   "key": "ALIVE",
+   "stage": "Foundation",
+   "verb": "Digestive · Gut · Sleep · Stress",
+   "feel": "Calm, settled gut",
+   "color": "#74A57E",
+   "why": "The foundation that threads through every pathway. The gut houses ~70% of immune cells and influences neurotransmitter production; sleep drives cellular repair; stress regulation keeps the whole system in balance. When ALIVE is strong, every other pathway works better.",
+   "categories": [
+    "Digestive harmony — nutrient breakdown & absorption",
+    "Gut microbiome balance for immune & mental health",
+    "Sleep quality for cellular repair & hormones",
+    "Stress management & cortisol balance"
+   ],
+   "foods": [
+    "Prebiotic fiber: Jerusalem artichoke, garlic, onion, asparagus",
+    "Fermented: kefir, kombucha, sauerkraut, kimchi, miso",
+    "Gut-lining repair: bone broth, collagen, cabbage juice",
+    "Sleep: tart cherries, magnesium-rich pumpkin seeds",
+    "Adaptogens: ashwagandha, holy basil, rhodiola",
+    "Digestive enzymes: pineapple, papaya, ginger"
+   ]
+  },
+  {
+   "n": 2,
+   "key": "PURIFY",
+   "stage": "Cleanse",
+   "verb": "Detoxification",
+   "feel": "Light, refreshed",
+   "color": "#9BB8D3",
+   "why": "The body accumulates environmental toxins and metabolic waste daily. Supporting the liver, lymphatic system and kidneys ensures clean cellular function. PURIFY connects deeply with ALIVE, DEFENSE and RESTORE.",
+   "categories": [
+    "Whole-body detoxification",
+    "Liver support — Phase I & II pathways",
+    "Lymphatic system & cellular waste removal",
+    "Kidney & urinary health",
+    "Heavy-metal detox"
+   ],
+   "foods": [
+    "Cruciferous: broccoli, Brussels sprouts, cauliflower",
+    "Sulfur-rich: garlic, onion, eggs, wild fish (glutathione)",
+    "Chlorophyll greens: cilantro, parsley, spinach",
+    "Kidney support: cranberry, celery, cucumber",
+    "Citrus limonene: lemon, lime, grapefruit",
+    "Detox herbs: milk thistle, dandelion, burdock"
+   ]
+  },
+  {
+   "n": 3,
+   "key": "DEFENSE",
+   "stage": "Protect",
+   "verb": "Immune · Inflammation · Skin",
+   "feel": "Protected, resilient",
+   "color": "#B06A52",
+   "why": "Chronic inflammation is the root driver of most disease. The immune system and skin work together as the body's protective shield. DEFENSE connects to ALIVE via the gut-skin axis, to PURIFY by reducing toxic load, and to RESTORE via the inflammation–hormone link.",
+   "categories": [
+    "Immune system boost",
+    "Inflammation reduction",
+    "Skin health — barrier & vitality"
+   ],
+   "foods": [
+    "Vitamin C: acerola, red pepper, strawberry, kiwi",
+    "Zinc: oysters, grass-fed beef, pumpkin seeds",
+    "Omega-3s: wild salmon, sardines, walnuts",
+    "Medicinal mushrooms: shiitake, reishi, turkey tail",
+    "Quercetin: red onion, apple, berries",
+    "Skin: collagen, vitamin A, biotin"
+   ]
+  },
+  {
+   "n": 4,
+   "key": "RESTORE",
+   "stage": "Regulate",
+   "verb": "Hormone · Metabolic · Blood Sugar",
+   "feel": "Balanced, restored",
+   "color": "#ECA154",
+   "why": "Hormones are the master control system — regulating metabolism, mood, energy and aging. Blood-sugar stability is foundational to all hormone health. RESTORE sits at the journey's center because hormones touch everything.",
+   "categories": [
+    "Blood sugar & insulin regulation",
+    "Thyroid & metabolic rate",
+    "Adrenal & stress-hormone balance",
+    "Men's & women's hormone health",
+    "Weight & GLP-1 / metabolic support"
+   ],
+   "foods": [
+    "Blood sugar: protein each meal, Ceylon cinnamon",
+    "Hormone fats: avocado, olive oil, nuts, seeds, omega-3",
+    "Estrogen metabolism: cruciferous vegetables",
+    "Thyroid: sea vegetables (iodine), Brazil nuts (selenium)",
+    "Adaptogens: ashwagandha, maca, holy basil"
+   ]
+  },
+  {
+   "n": 5,
+   "key": "HARMONY",
+   "stage": "Circulate",
+   "verb": "Cardiovascular",
+   "feel": "Strong-hearted",
+   "color": "#5E8FA8",
+   "why": "The cardiovascular system is the highway delivering nutrients and oxygen to every cell. HARMONY connects to DEFENSE (atherosclerosis is inflammatory), RESTORE (insulin resistance) and FORCE (circulation fuels performance).",
+   "categories": [
+    "Cardiovascular wellness & vascular function",
+    "Blood-pressure management",
+    "Cholesterol & lipid balance"
+   ],
+   "foods": [
+    "Omega-3s: wild salmon, sardines, walnuts",
+    "Potassium: spinach, beets, sweet potato, avocado",
+    "Soluble fiber: oats (beta-glucan), barley, apples",
+    "Nitric-oxide: beets, arugula, leafy greens",
+    "Magnesium: nuts, seeds, dark chocolate, greens"
+   ]
+  },
+  {
+   "n": 6,
+   "key": "CLARITY",
+   "stage": "Control",
+   "verb": "Brain & Mood",
+   "feel": "Clear-headed, focused",
+   "color": "#C2D7E6",
+   "why": "The brain consumes 20% of the body's energy and depends on every other system. CLARITY connects to ALIVE via the gut-brain axis, to HARMONY via blood flow, to RESTORE via thyroid & cortisol, and to DEFENSE via neuroinflammation.",
+   "categories": [
+    "Brain function & neuroplasticity",
+    "Cognitive performance — memory & focus",
+    "Mood support & neurotransmitter health"
+   ],
+   "foods": [
+    "Brain omega-3s: wild salmon, sardines, walnuts",
+    "B-vitamins: eggs, leafy greens, nutritional yeast",
+    "Polyphenols: wild blueberries, dark chocolate, green tea",
+    "Choline: eggs, salmon for memory",
+    "Lion's mane, reishi, cordyceps mushrooms"
+   ]
+  },
+  {
+   "n": 7,
+   "key": "FORCE",
+   "stage": "Perform",
+   "verb": "Energy · Muscle · Bone · Joint",
+   "feel": "Energized, strong",
+   "color": "#C9722E",
+   "why": "Energy is produced in the mitochondria that fuel everything. The musculoskeletal system determines mobility and quality of life. FORCE connects to ALIVE, RESTORE, DEFENSE and HARMONY.",
+   "categories": [
+    "Energy enhancement & ATP production",
+    "Fatigue recovery",
+    "Muscle — strength & protein synthesis",
+    "Mitochondrial support",
+    "Bone & joint health"
+   ],
+   "foods": [
+    "Iron proteins: grass-fed beef, liver, oysters, clams",
+    "Plant iron + vitamin C: lentils, spinach, pumpkin seeds",
+    "Mitochondrial: CoQ10, alpha-lipoic acid, magnesium",
+    "Bone trio: calcium, vitamin D, vitamin K2",
+    "Joint: collagen, bone broth, omega-3, turmeric"
+   ]
+  },
+  {
+   "n": 8,
+   "key": "LONGEVITY",
+   "stage": "Thrive",
+   "verb": "Aging · Prevention · Aesthetics",
+   "feel": "Ageless, glowing",
+   "color": "#A9C7AA",
+   "why": "With all systems performing optimally, we extend healthspan and vitality. This pathway focuses on cellular aging, autophagy, sirtuin activation, and youthful function. Aesthetics reflect internal health.",
+   "categories": [
+    "Longevity & healthspan extension",
+    "Aesthetics & skin vitality"
+   ],
+   "foods": [
+    "Polyphenols: wild blueberries, pomegranate, dark chocolate, EVOO",
+    "Autophagy: aged cheese (spermidine), green tea, mushrooms",
+    "Sirtuin activators: resveratrol, pterostilbene, quercetin",
+    "Anti-aging omega-3s: wild salmon (astaxanthin), sardines",
+    "Collagen-building: vitamin C, glycine, copper, zinc, silica"
+   ]
+  }
+ ]
+}

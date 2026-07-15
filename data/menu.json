@@ -1,0 +1,464 @@
+{
+  "stations": [
+    "SOUP",
+    "SALAD",
+    "MAIN",
+    "DESSERT"
+  ],
+  "dishes": [
+    {
+      "name": "Healing Mushroom Broth",
+      "station": "SOUP",
+      "pathways": [
+        "DEFENSE",
+        "LONGEVITY"
+      ],
+      "kcal": 50,
+      "desc": "A deeply savory restorative broth from shiitake and portabella mushrooms with celeriac and shallots.",
+      "photo": "data/img/14666847.jpg"
+    },
+    {
+      "name": "Butternut Squash Soup",
+      "station": "SOUP",
+      "pathways": [
+        "FORCE",
+        "DEFENSE"
+      ],
+      "kcal": 250,
+      "desc": "Velvety roasted butternut squash, shallots and celery with fresh sage.",
+      "photo": "data/img/12148201.jpg"
+    },
+    {
+      "name": "Authentic Greek Salad",
+      "station": "SALAD",
+      "pathways": [
+        "HARMONY"
+      ],
+      "kcal": 60,
+      "desc": "Grape tomatoes, cucumbers, red onion and parsley with a block of organic feta.",
+      "photo": "data/img/11815296.jpg"
+    },
+    {
+      "name": "Roasted Cauliflower Pomegranate Salad",
+      "station": "SALAD",
+      "pathways": [
+        "PURIFY"
+      ],
+      "kcal": 220,
+      "desc": "Roasted cauliflower with parsley, mint and sparkling pomegranate seeds.",
+      "photo": "data/img/12506481.jpg"
+    },
+    {
+      "name": "Miso Black Cod",
+      "station": "MAIN",
+      "pathways": [
+        "CLARITY"
+      ],
+      "kcal": 270,
+      "desc": "Delicate black cod in a sweet white miso glaze, baked to perfection.",
+      "photo": ""
+    },
+    {
+      "name": "Miso Tempeh Bowl",
+      "station": "MAIN",
+      "pathways": [
+        "CLARITY"
+      ],
+      "kcal": 235,
+      "desc": "Marinated tempeh with quinoa, fennel and cabbage.",
+      "photo": "data/img/11464240.jpg"
+    },
+    {
+      "name": "Glazed Tofu with Ginger & Garlic",
+      "station": "MAIN",
+      "pathways": [
+        "CLARITY"
+      ],
+      "kcal": 280,
+      "desc": "Pan-seared tofu with coconut aminos and rice wine vinegar.",
+      "photo": "data/img/11380100.jpg"
+    },
+    {
+      "name": "Honey Orange Sea Bass with Lentils",
+      "station": "MAIN",
+      "pathways": [
+        "HARMONY"
+      ],
+      "kcal": 215,
+      "desc": "Flaky sea bass with a citrus glaze over warm lentils.",
+      "photo": "data/img/17674616.jpg"
+    },
+    {
+      "name": "Wholesome Plant-Based Burger",
+      "station": "MAIN",
+      "pathways": [
+        "HARMONY"
+      ],
+      "kcal": 280,
+      "desc": "Black bean, walnut and mushroom patty on a toasted bun.",
+      "photo": "data/img/13722321.jpg"
+    },
+    {
+      "name": "Seared Tofu with Green Salsa",
+      "station": "MAIN",
+      "pathways": [
+        "HARMONY"
+      ],
+      "kcal": 220,
+      "desc": "Pan-seared tofu with vibrant fresh salsa verde.",
+      "photo": "data/img/11380100.jpg"
+    },
+    {
+      "name": "Glazed Chicken Thigh",
+      "station": "MAIN",
+      "pathways": [
+        "FORCE"
+      ],
+      "kcal": 250,
+      "desc": "Savory glazed chicken thigh built for energy and recovery.",
+      "photo": "data/img/14666847.jpg"
+    },
+    {
+      "name": "Sweet Potato Cakes",
+      "station": "MAIN",
+      "pathways": [
+        "FORCE"
+      ],
+      "kcal": 180,
+      "desc": "Savory cakes of mashed sweet potato with spelt flour and egg.",
+      "photo": "data/img/17875747.jpg"
+    },
+    {
+      "name": "Lentil Meatballs in Tomato Sauce",
+      "station": "MAIN",
+      "pathways": [
+        "FORCE"
+      ],
+      "kcal": 250,
+      "desc": "Plant-based meatballs from lentils, walnuts and mushrooms.",
+      "photo": "data/img/11777672.jpg"
+    },
+    {
+      "name": "Haddock and Cauliflower",
+      "station": "MAIN",
+      "pathways": [
+        "PURIFY"
+      ],
+      "kcal": 280,
+      "desc": "Delicate haddock with smooth cauliflower puree and toasted hazelnuts.",
+      "photo": ""
+    },
+    {
+      "name": "Vegetable Tagine with Tofu",
+      "station": "MAIN",
+      "pathways": [
+        "PURIFY"
+      ],
+      "kcal": 260,
+      "desc": "Moroccan-style stew with tofu, carrots and zucchini.",
+      "photo": "data/img/11464508.jpg"
+    },
+    {
+      "name": "Curried Roasted Cauliflower",
+      "station": "MAIN",
+      "pathways": [
+        "PURIFY"
+      ],
+      "kcal": 150,
+      "desc": "Tender cauliflower florets with a flavorful curry sauce.",
+      "photo": "data/img/12506481.jpg"
+    },
+    {
+      "name": "Citrus Glazed Chilean Seabass",
+      "station": "MAIN",
+      "pathways": [
+        "RESTORE"
+      ],
+      "kcal": 290,
+      "desc": "Buttery seabass with bright citrus and miso glaze.",
+      "photo": ""
+    },
+    {
+      "name": "White Shakshouka with Poached Eggs",
+      "station": "MAIN",
+      "pathways": [
+        "RESTORE"
+      ],
+      "kcal": 260,
+      "desc": "Eggs poached in creamy sautéed leeks and spinach with cumin and feta.",
+      "photo": ""
+    },
+    {
+      "name": "Artichoke & Spinach Risotto",
+      "station": "MAIN",
+      "pathways": [
+        "RESTORE"
+      ],
+      "kcal": 280,
+      "desc": "Creamy Arborio rice with artichoke hearts and fresh spinach.",
+      "photo": "data/img/11178348.jpg"
+    },
+    {
+      "name": "Grilled Teriyaki Salmon",
+      "station": "MAIN",
+      "pathways": [
+        "DEFENSE"
+      ],
+      "kcal": 300,
+      "desc": "Wild salmon grilled with a classic sweet and savory teriyaki glaze.",
+      "photo": "data/img/11829649.jpg"
+    },
+    {
+      "name": "Vegetable Curry",
+      "station": "MAIN",
+      "pathways": [
+        "DEFENSE"
+      ],
+      "kcal": 280,
+      "desc": "Zucchini and carrots in fragrant spiced coconut sauce.",
+      "photo": "data/img/11464508.jpg"
+    },
+    {
+      "name": "Red Thai Tofu Curry",
+      "station": "MAIN",
+      "pathways": [
+        "DEFENSE"
+      ],
+      "kcal": 280,
+      "desc": "Organic tofu in red curry coconut milk with fresh vegetables.",
+      "photo": "data/img/12043389.jpg"
+    },
+    {
+      "name": "Poached Snapper on Banana Leaves",
+      "station": "MAIN",
+      "pathways": [
+        "ALIVE"
+      ],
+      "kcal": 250,
+      "desc": "Snapper gently poached and served on fragrant banana leaves.",
+      "photo": "data/img/11332000.jpg"
+    },
+    {
+      "name": "Kimchi Pancake",
+      "station": "MAIN",
+      "pathways": [
+        "ALIVE"
+      ],
+      "kcal": 250,
+      "desc": "Savory chickpea flour pancake filled with spicy fermented kimchi.",
+      "photo": "data/img/12647486.jpg"
+    },
+    {
+      "name": "Green Burrito",
+      "station": "MAIN",
+      "pathways": [
+        "ALIVE"
+      ],
+      "kcal": 200,
+      "desc": "A fresh green burrito packed with gut-loving vegetables.",
+      "photo": "data/img/11173116.jpg"
+    },
+    {
+      "name": "Red Mullet with Vinaigrette",
+      "station": "MAIN",
+      "pathways": [
+        "LONGEVITY"
+      ],
+      "kcal": 280,
+      "desc": "Red mullet dressed in a bright herb vinaigrette.",
+      "photo": "data/img/12043389.jpg"
+    },
+    {
+      "name": "Smoky Spiced Rice with Tempeh",
+      "station": "MAIN",
+      "pathways": [
+        "LONGEVITY"
+      ],
+      "kcal": 250,
+      "desc": "Smoky spiced rice with protein-rich tempeh.",
+      "photo": ""
+    },
+    {
+      "name": "Quinoa Bowl with Beets & Miso",
+      "station": "MAIN",
+      "pathways": [
+        "LONGEVITY"
+      ],
+      "kcal": 300,
+      "desc": "Vibrant quinoa topped with roasted beets, fresh greens and miso dressing.",
+      "photo": "data/img/14891488.jpg"
+    },
+    {
+      "name": "Acai Bowl Base",
+      "station": "DESSERT",
+      "pathways": [
+        "ALL"
+      ],
+      "kcal": 90,
+      "desc": "A chilled, creamy smoothie bowl base from pure unsweetened açai puree.",
+      "photo": "data/img/11785404.jpg"
+    },
+    {
+      "name": "Light Almond Sponge Cake",
+      "station": "DESSERT",
+      "pathways": [
+        "ALL"
+      ],
+      "kcal": 150,
+      "desc": "A light, airy, subtly sweet sponge cake made with fine almond flour.",
+      "photo": "data/img/12431201.jpg"
+    }
+  ],
+  "condiments": {
+    "SOUP": [
+      [
+        "CLARITY",
+        "Toasted Walnut & Rosemary Crumble",
+        "1 tbsp",
+        50
+      ],
+      [
+        "HARMONY",
+        "Extra Virgin Olive Oil Drizzle",
+        "1 tsp",
+        40
+      ],
+      [
+        "FORCE",
+        "Toasted Pumpkin & Hemp Seeds",
+        "1 tbsp",
+        55
+      ],
+      [
+        "PURIFY",
+        "Cilantro & Lemon Zest",
+        "1 tbsp",
+        5
+      ],
+      [
+        "RESTORE",
+        "Nutritional Yeast Flakes",
+        "1 tbsp",
+        20
+      ],
+      [
+        "DEFENSE",
+        "Garlic & Ginger Infused Oil",
+        "1 tsp",
+        40
+      ],
+      [
+        "ALIVE",
+        "Plain Coconut Yogurt",
+        "2 tbsp",
+        30
+      ],
+      [
+        "LONGEVITY",
+        "SR-Cashew Pesto",
+        "1 tbsp",
+        45
+      ]
+    ],
+    "SALAD": [
+      [
+        "CLARITY",
+        "Toasted Walnuts",
+        "1 tbsp",
+        50
+      ],
+      [
+        "HARMONY",
+        "SR Caper Vinaigrette",
+        "1.5 tbsp",
+        55
+      ],
+      [
+        "FORCE",
+        "Half Hard-Boiled Egg",
+        "½ egg",
+        40
+      ],
+      [
+        "PURIFY",
+        "Dandelion Greens",
+        "1 cup",
+        25
+      ],
+      [
+        "RESTORE",
+        "Sunflower Seeds",
+        "1 tbsp",
+        50
+      ],
+      [
+        "DEFENSE",
+        "Quercetin-Rich Red Onion",
+        "¼ cup",
+        15
+      ],
+      [
+        "ALIVE",
+        "Kimchi or Sauerkraut",
+        "¼ cup",
+        15
+      ],
+      [
+        "LONGEVITY",
+        "SR-Miso Dressing",
+        "2 tbsp",
+        50
+      ]
+    ],
+    "DESSERT": [
+      [
+        "CLARITY",
+        "Blueberry & Cacao Drizzle",
+        "2 tbsp",
+        40
+      ],
+      [
+        "HARMONY",
+        "Ground Flaxseed & Cinnamon",
+        "1 tbsp",
+        45
+      ],
+      [
+        "FORCE",
+        "Chopped Walnuts & Tart Cherry",
+        "1 tbsp",
+        60
+      ],
+      [
+        "PURIFY",
+        "Lemon-Ginger Infused Honey",
+        "1 tsp",
+        20
+      ],
+      [
+        "RESTORE",
+        "Goji Berry & Sunflower Seed Mix",
+        "1 tbsp",
+        50
+      ],
+      [
+        "DEFENSE",
+        "Elderberry Syrup Drizzle",
+        "1 tbsp",
+        35
+      ],
+      [
+        "ALIVE",
+        "Sprouted Pumpkin Seed & Mango",
+        "2 bites",
+        55
+      ],
+      [
+        "LONGEVITY",
+        "Pomegranate Seeds & Pistachios",
+        "2 tbsp",
+        50
+      ]
+    ]
+  }
+}

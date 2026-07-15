@@ -1,0 +1,1264 @@
+{
+ "photos": [
+  {
+   "file": "assets/dishes/citrus-water.jpg",
+   "name": "Citrus Water",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 34
+  },
+  {
+   "file": "assets/dishes/cool-cucumber-citrus-water.jpg",
+   "name": "Cool Cucumber Citrus Water",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 40
+  },
+  {
+   "file": "assets/dishes/mint-mist.jpg",
+   "name": "Mint Mist",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 58
+  },
+  {
+   "file": "assets/dishes/rose-water-cooler.jpg",
+   "name": "Rose Water cooler",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/shiso-yuzu-infused-water.jpg",
+   "name": "Shiso Yuzu Infused Water",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 46
+  },
+  {
+   "file": "assets/dishes/carambola-citrus-water.jpg",
+   "name": "Carambola Citrus Water",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/celery-grape-fizz.jpg",
+   "name": "Celery Grape Fizz",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/pineaple-spritzer.jpg",
+   "name": "Pineaple spritzer",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 61
+  },
+  {
+   "file": "assets/dishes/lemongrass-tonic.jpg",
+   "name": "Lemongrass Tonic",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/watermelon-tonic.jpg",
+   "name": "Watermelon Tonic",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 23
+  },
+  {
+   "file": "assets/dishes/sparkling-cherry-tonic.jpg",
+   "name": "Sparkling Cherry Tonic",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/honey-ginseng-tonic.jpg",
+   "name": "Honey Ginseng Tonic",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 53
+  },
+  {
+   "file": "assets/dishes/orange-turmeric-tonic.jpg",
+   "name": "Orange Turmeric Tonic",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 30
+  },
+  {
+   "file": "assets/dishes/citrus-tonic.jpg",
+   "name": "Citrus Tonic",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/hibiscus-tangerine-cooler.jpg",
+   "name": "Hibiscus Tangerine Cooler",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 41
+  },
+  {
+   "file": "assets/dishes/lavender-anxiety-free-cooler.jpg",
+   "name": "Lavender Anxiety free Cooler",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 34
+  },
+  {
+   "file": "assets/dishes/hibiscus-rose-vascular-tonic.jpg",
+   "name": "Hibiscus Rose Vascular Tonic",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 19
+  },
+  {
+   "file": "assets/dishes/blueberry-jasmine-fizz.jpg",
+   "name": "Blueberry Jasmine Fizz",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 24
+  },
+  {
+   "file": "assets/dishes/matcha-yuzu-neuro-tonic.jpg",
+   "name": "Matcha Yuzu Neuro-Tonic",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/digestive-fire-elixir-shot.jpg",
+   "name": "Digestive Fire Elixir Shot",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 24
+  },
+  {
+   "file": "assets/dishes/cleanse-cayenne-shot.jpg",
+   "name": "Cleanse Cayenne Shot",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 20
+  },
+  {
+   "file": "assets/dishes/pineapple-turmeric-tonic-juice.jpg",
+   "name": "Pineapple Turmeric Tonic Juice",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 32
+  },
+  {
+   "file": "assets/dishes/green-goddess-juice.jpg",
+   "name": "Green Goddess Juice",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/watermelon-chia-juice.jpg",
+   "name": "Watermelon chia juice",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 39
+  },
+  {
+   "file": "assets/dishes/hibiscus-juice.jpg",
+   "name": "Hibiscus juice",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 17
+  },
+  {
+   "file": "assets/dishes/cilantro-lime-phytonutrient-juice-fizz.jpg",
+   "name": "Cilantro Lime Phytonutrient Juice Fizz",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 32
+  },
+  {
+   "file": "assets/dishes/moringa-citrus-mango-cooler.jpg",
+   "name": "Moringa Citrus Mango Cooler",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/ginger-lemonade.jpg",
+   "name": "Ginger Lemonade",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/spiced-summer-squash-soup.jpg",
+   "name": "Spiced Summer Squash Soup",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/thai-soup-with-lemongrass.jpg",
+   "name": "Thai Soup with Lemongrass",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 62
+  },
+  {
+   "file": "assets/dishes/peas-and-lettuce-soup.jpg",
+   "name": "Peas and Lettuce Soup",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 47
+  },
+  {
+   "file": "assets/dishes/zucchini-soup-with-saffron.jpg",
+   "name": "Zucchini Soup with Saffron",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 31
+  },
+  {
+   "file": "assets/dishes/green-peas-harrisa-and-mint-soup.jpg",
+   "name": "Green Peas, Harrisa and mint Soup",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/asparagus-and-basil-soup.jpg",
+   "name": "Asparagus and basil soup",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 77
+  },
+  {
+   "file": "assets/dishes/creamy-turmeric-lemon-soup.jpg",
+   "name": "Creamy Turmeric Lemon Soup",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/velvety-spinach-soup.jpg",
+   "name": "Velvety Spinach Soup",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 48
+  },
+  {
+   "file": "assets/dishes/zucchini-and-chickpea-cream-soup.jpg",
+   "name": "Zucchini and Chickpea Cream Soup",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 61
+  },
+  {
+   "file": "assets/dishes/cauliflower-and-corn-soup.jpg",
+   "name": "Cauliflower and corn Soup",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 60
+  },
+  {
+   "file": "assets/dishes/noodle-broth.jpg",
+   "name": "Noodle Broth",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/broccoli-and-arugula-soup.jpg",
+   "name": "Broccoli and Arugula Soup",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/vichyssoise-keto-soup.jpg",
+   "name": "Vichyssoise Keto Soup",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/courgettte-and-semi-dried-tomato-soup.jpg",
+   "name": "Courgettte and Semi dried tomato Soup",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/thai-vegetables-soup.jpg",
+   "name": "Thai Vegetables Soup",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 60
+  },
+  {
+   "file": "assets/dishes/watermelon-salad-with-figs.jpg",
+   "name": "Watermelon Salad with Figs",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 33
+  },
+  {
+   "file": "assets/dishes/watermelon-avo-and-cucumber-salad.jpg",
+   "name": "Watermelon Avo and cucumber salad",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 57
+  },
+  {
+   "file": "assets/dishes/santorini-salad.jpg",
+   "name": "Santorini Salad",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/heirloom-salad-with-black-rice-and-edamame.jpg",
+   "name": "Heirloom Salad with black rice and edamame",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 47
+  },
+  {
+   "file": "assets/dishes/crunchy-tabbouleh.jpg",
+   "name": "Crunchy Tabbouleh",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 65
+  },
+  {
+   "file": "assets/dishes/panzanela.jpg",
+   "name": "Panzanela",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/green-salad-with-corn-avocado-grill-peach.jpg",
+   "name": "Green Salad With Corn Avocado& Grill peach",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 34
+  },
+  {
+   "file": "assets/dishes/millet-nectarine-and-corn-salad.jpg",
+   "name": "Millet, Nectarine, and Corn Salad",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/citrus-pistachio-quinoas-salad.jpg",
+   "name": "Citrus Pistachio Quinoas salad",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 47
+  },
+  {
+   "file": "assets/dishes/pistachio-burrata-salad.jpg",
+   "name": "Pistachio Burrata Salad",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 34
+  },
+  {
+   "file": "assets/dishes/fennel-cucumber-and-apricot-salad.jpg",
+   "name": "Fennel Cucumber and Apricot Salad",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 58
+  },
+  {
+   "file": "assets/dishes/som-tam-papaya-salad.jpg",
+   "name": "Som Tam Papaya Salad",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 68
+  },
+  {
+   "file": "assets/dishes/peach-and-beans-shallots-salad.jpg",
+   "name": "Peach and Beans Shallots salad",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/wild-rice-curly-kale-pistachio-salad.jpg",
+   "name": "Wild Rice, Curly Kale & Pistachio Salad",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 22
+  },
+  {
+   "file": "assets/dishes/edamame-and-barley-salad.jpg",
+   "name": "Edamame and barley salad",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/avocado-lime-salad.jpg",
+   "name": "Avocado Lime Salad",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 81
+  },
+  {
+   "file": "assets/dishes/jicama-salad.jpg",
+   "name": "Jicama Salad",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/somen-salad.jpg",
+   "name": "Somen Salad",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 48
+  },
+  {
+   "file": "assets/dishes/chopped-salad-dukkah.jpg",
+   "name": "Chopped Salad Dukkah",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/cauliflower-mint-salad.jpg",
+   "name": "Cauliflower & Mint Salad",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 54
+  },
+  {
+   "file": "assets/dishes/ceviche.jpg",
+   "name": "Ceviche",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 46
+  },
+  {
+   "file": "assets/dishes/salmon-tartare.jpg",
+   "name": "Salmon Tartare",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 60
+  },
+  {
+   "file": "assets/dishes/tuna-tataki-bowl.jpg",
+   "name": "Tuna Tataki Bowl",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 58
+  },
+  {
+   "file": "assets/dishes/fish-tataki.jpg",
+   "name": "Fish Tataki",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/zucchini-fritters.jpg",
+   "name": "Zucchini Fritters",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/edamame-bites.jpg",
+   "name": "Edamame Bites",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/beet-fritters.jpg",
+   "name": "Beet Fritters",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 24
+  },
+  {
+   "file": "assets/dishes/pea-hummus.jpg",
+   "name": "Pea Hummus",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 96
+  },
+  {
+   "file": "assets/dishes/raw-pistachio-hummus.jpg",
+   "name": "Raw Pistachio Hummus",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 84
+  },
+  {
+   "file": "assets/dishes/guacamole-with-sprouted-seeds.jpg",
+   "name": "Guacamole with Sprouted seeds",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/accras-pumpkin-bites.jpg",
+   "name": "Accras Pumpkin bites",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/roll-tofu-mint-peanut-sauce.jpg",
+   "name": "Roll Tofu /mint / peanut sauce /",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 55
+  },
+  {
+   "file": "assets/dishes/eggplant-miso-with-green-curry.jpg",
+   "name": "Eggplant Miso with Green Curry",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 54
+  },
+  {
+   "file": "assets/dishes/grilled-ratatouille-with-tofu.jpg",
+   "name": "Grilled Ratatouille with Tofu",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 37
+  },
+  {
+   "file": "assets/dishes/cauliflower-steak-sweet-corn-butter.jpg",
+   "name": "Cauliflower Steak Sweet Corn Butter",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 72
+  },
+  {
+   "file": "assets/dishes/whole-roasted-cauliflower-with-curried-sauce.jpg",
+   "name": "Whole Roasted Cauliflower with Curried Sauce",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/seared-tofu-with-mirin-salsa.jpg",
+   "name": "Seared Tofu with Mirin Salsa",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 115
+  },
+  {
+   "file": "assets/dishes/summer-squash-stuffed-with-chickpeas.jpg",
+   "name": "Summer Squash stuffed with chickpeas",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/miso-tempeh-bowl-with-kale-pesto.jpg",
+   "name": "Miso Tempeh Bowl with Kale Pesto",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 116
+  },
+  {
+   "file": "assets/dishes/vegetables-tian.jpg",
+   "name": "Vegetables Tian",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 108
+  },
+  {
+   "file": "assets/dishes/polenta-with-roasted-corn-and-braised-tofu.jpg",
+   "name": "Polenta With Roasted Corn and Braised Tofu",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 46
+  },
+  {
+   "file": "assets/dishes/braised-tagine-with-tofu.jpg",
+   "name": "Braised Tagine with Tofu",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/pan-fried-tofu-konjac-with-black-pepper-sauce.jpg",
+   "name": "Pan-Fried Tofu , Konjac with Black Pepper Sauce",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/plant-base-tofu-curry.jpg",
+   "name": "Plant base Tofu Curry",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/thai-tofu-lettuce-wraps.jpg",
+   "name": "Thai tofu Lettuce Wraps",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 43
+  },
+  {
+   "file": "assets/dishes/tofu-taco.jpg",
+   "name": "Tofu Taco",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 55
+  },
+  {
+   "file": "assets/dishes/wholesome-plant-based-burger.jpg",
+   "name": "Wholesome Plant Based Burger",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 79
+  },
+  {
+   "file": "assets/dishes/seared-tofu-and-glazed-veggies.jpg",
+   "name": "Seared Tofu and Glazed Veggies",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 29
+  },
+  {
+   "file": "assets/dishes/citrus-glazed-halibut.jpg",
+   "name": "Citrus Glazed Halibut",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 64
+  },
+  {
+   "file": "assets/dishes/black-seabass-and-wasabi-matcha-vierge-sauce.jpg",
+   "name": "Black Seabass and wasabi Matcha vierge sauce",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 50
+  },
+  {
+   "file": "assets/dishes/miso-black-cod.jpg",
+   "name": "Miso Black Cod",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 37
+  },
+  {
+   "file": "assets/dishes/grilled-teriyaki-salmon.jpg",
+   "name": "Grilled Teriyaki Salmon",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 40
+  },
+  {
+   "file": "assets/dishes/seared-scallops-with-pesto.jpg",
+   "name": "Seared Scallops with pesto",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 50
+  },
+  {
+   "file": "assets/dishes/seabass-vierge-sauce.jpg",
+   "name": "Seabass Vierge Sauce",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/seabass-peanut-sauce.jpg",
+   "name": "Seabass & Peanut sauce",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/poached-fish-with-thai-sauce-basil-cilantro-fried-garlic.jpg",
+   "name": "Poached Fish with Thai sauce ( basil/ cilantro/ fried garlic",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/ginger-wild-fish.jpg",
+   "name": "Ginger Wild Fish",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 65
+  },
+  {
+   "file": "assets/dishes/mahi-chimichuri.jpg",
+   "name": "Mahi Chimichuri",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 25
+  },
+  {
+   "file": "assets/dishes/red-thai-prawn-curry.jpg",
+   "name": "Red Thai Prawn Curry",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 48
+  },
+  {
+   "file": "assets/dishes/pan-seared-rock-shrimp.jpg",
+   "name": "Pan-Seared Rock shrimp",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 43
+  },
+  {
+   "file": "assets/dishes/spicy-shrimp-with-avocado-slaw.jpg",
+   "name": "Spicy Shrimp with Avocado Slaw",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/paella-provencal-seafood.jpg",
+   "name": "Paella Provencal seafood",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 56
+  },
+  {
+   "file": "assets/dishes/honey-and-orange-roast-sea-bass-with-lentils.jpg",
+   "name": "Honey and Orange Roast Sea Bass with Lentils",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/t-mediterranean-halibut-e.jpg",
+   "name": "T. Mediterranean Halibut E",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 37
+  },
+  {
+   "file": "assets/dishes/t-coconut-curry-halibut-w-saffron.jpg",
+   "name": "T. Coconut Curry Halibut w/ Saffron",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/grilled-summer-sqash-and-heirllom-tomatoes.jpg",
+   "name": "Grilled Summer Sqash and Heirllom tomatoes",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 29
+  },
+  {
+   "file": "assets/dishes/rosted-hazelback-zuchinni.jpg",
+   "name": "Rosted hazelback zuchinni",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 32
+  },
+  {
+   "file": "assets/dishes/glazed-bok-choy-and-brussels-sprout.jpg",
+   "name": "Glazed Bok Choy and Brussels Sprout",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/green-beans-with-vinaigrette-nuts.jpg",
+   "name": "Green Beans with Vinaigrette & Nuts",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 18
+  },
+  {
+   "file": "assets/dishes/pressed-cucumber.jpg",
+   "name": "Pressed Cucumber",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/baked-zuchinni-with-chives.jpg",
+   "name": "Baked Zuchinni with chives",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/parmesan-crusted-broccoli.jpg",
+   "name": "Parmesan Crusted Broccoli",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/cumin-rice.jpg",
+   "name": "Cumin Rice",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 64
+  },
+  {
+   "file": "assets/dishes/persian-rice.jpg",
+   "name": "Persian Rice",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 46
+  },
+  {
+   "file": "assets/dishes/tropical-rice.jpg",
+   "name": "Tropical Rice",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/roasted-vegetables.jpg",
+   "name": "Roasted Vegetables",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/pak-choi.jpg",
+   "name": "Pak Choi",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 48
+  },
+  {
+   "file": "assets/dishes/crispy-parsmesan-brussel-sprouts.jpg",
+   "name": "Crispy Parsmesan Brussel Sprouts",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 21
+  },
+  {
+   "file": "assets/dishes/potatoes-and-gloden-beet-bravas.jpg",
+   "name": "Potatoes and Gloden Beet Bravas",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 22
+  },
+  {
+   "file": "assets/dishes/chimichuri.jpg",
+   "name": "Chimichuri",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 30
+  },
+  {
+   "file": "assets/dishes/green-parlsey-sauce.jpg",
+   "name": "Green Parlsey sauce",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/salsa-verde.jpg",
+   "name": "Salsa Verde",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 31
+  },
+  {
+   "file": "assets/dishes/cashew-pesto.jpg",
+   "name": "Cashew Pesto",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 37
+  },
+  {
+   "file": "assets/dishes/pistachio-pesto.jpg",
+   "name": "Pistachio Pesto",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 72
+  },
+  {
+   "file": "assets/dishes/tahini-sauce.jpg",
+   "name": "Tahini Sauce",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 24
+  },
+  {
+   "file": "assets/dishes/green-tahini.jpg",
+   "name": "Green Tahini",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/harissa-sauce.jpg",
+   "name": "Harissa Sauce",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 29
+  },
+  {
+   "file": "assets/dishes/curry-sauce.jpg",
+   "name": "Curry Sauce",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/smoked-romesco.jpg",
+   "name": "Smoked Romesco",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 56
+  },
+  {
+   "file": "assets/dishes/mint-sauce.jpg",
+   "name": "Mint Sauce",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/bearnaise.jpg",
+   "name": "Bearnaise",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/bravas-sauce.jpg",
+   "name": "Bravas sauce",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/aioli-sauce.jpg",
+   "name": "Aioli Sauce",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/spicy-mint-pesto.jpg",
+   "name": "Spicy Mint Pesto",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 18
+  },
+  {
+   "file": "assets/dishes/fermented-chili-sauce.jpg",
+   "name": "Fermented Chili Sauce",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 18
+  },
+  {
+   "file": "assets/dishes/satay-sauce.jpg",
+   "name": "Satay sauce",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/summer-fruits-panacota.jpg",
+   "name": "Summer Fruits Panacota",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 51
+  },
+  {
+   "file": "assets/dishes/mango-creme-brulee.jpg",
+   "name": "Mango Crème Brûlée",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 54
+  },
+  {
+   "file": "assets/dishes/passion-fruit-crema.jpg",
+   "name": "Passion Fruit Crema",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/strawberry-shortcake.jpg",
+   "name": "Strawberry Shortcake",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 22
+  },
+  {
+   "file": "assets/dishes/blueberry-almond-tart.jpg",
+   "name": "Blueberry Almond Tart",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 22
+  },
+  {
+   "file": "assets/dishes/raspberry-hibiscus-tart.jpg",
+   "name": "Raspberry Hibiscus Tart",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/summer-cake.jpg",
+   "name": "Summer Cake",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 28
+  },
+  {
+   "file": "assets/dishes/citrus-kefir-panna-cotta.jpg",
+   "name": "Citrus Kefir Panna Cotta",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 40
+  },
+  {
+   "file": "assets/dishes/matcha-citrus-panna-cotta.jpg",
+   "name": "Matcha Citrus Panna Cotta",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 30
+  },
+  {
+   "file": "assets/dishes/peach-tray-bake.jpg",
+   "name": "Peach Tray Bake",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 42
+  },
+  {
+   "file": "assets/dishes/raspberry-financiers.jpg",
+   "name": "Raspberry Financiers",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 33
+  },
+  {
+   "file": "assets/dishes/finacier-hisbiscus-rose-and-almond.jpg",
+   "name": "Finacier Hisbiscus Rose and Almond",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 32
+  },
+  {
+   "file": "assets/dishes/cherry-frangipane.jpg",
+   "name": "Cherry Frangipane",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 32
+  },
+  {
+   "file": "assets/dishes/cacao-avocado-mousse-cup.jpg",
+   "name": "Cacao Avocado Mousse Cup",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/earl-grey-sesame-namelaka.jpg",
+   "name": "Earl Grey Sesame Namelaka",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 33
+  },
+  {
+   "file": "assets/dishes/tahini-wellness-pastry.jpg",
+   "name": "Tahini Wellness Pastry",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/lemon-bar.jpg",
+   "name": "Lemon Bar",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/lemon-ginger-olive-oil-cake.jpg",
+   "name": "Lemon Ginger Olive Oil Cake",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 77
+  },
+  {
+   "file": "assets/dishes/flourless-chocolate-cake.jpg",
+   "name": "Flourless Chocolate Cake",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 21
+  },
+  {
+   "file": "assets/dishes/berries-crumble-pie.jpg",
+   "name": "Berries crumble pie",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 68
+  },
+  {
+   "file": "assets/dishes/poached-pear-with-basil-and-lemon-syrup.jpg",
+   "name": "Poached Pear with Basil and Lemon Syrup",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 27
+  },
+  {
+   "file": "assets/dishes/acai-sorbet-blackberry-granola.jpg",
+   "name": "Acai Sorbet ,blackberry, Granola",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 45
+  },
+  {
+   "file": "assets/dishes/cherry-sorbet.jpg",
+   "name": "Cherry Sorbet",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 24
+  },
+  {
+   "file": "assets/dishes/asian-pear-sorbet.jpg",
+   "name": "Asian Pear Sorbet",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 67
+  },
+  {
+   "file": "assets/dishes/pineapple-ginger-sorbet.jpg",
+   "name": "Pineapple Ginger Sorbet",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/cucumber-lime-granita-with-mint.jpg",
+   "name": "Cucumber Lime Granita with Mint",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 59
+  },
+  {
+   "file": "assets/dishes/honeydew-lime-ice-with-basil.jpg",
+   "name": "Honeydew Lime Ice with Basil",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 38
+  },
+  {
+   "file": "assets/dishes/yoghurt-sorbet.jpg",
+   "name": "Yoghurt Sorbet",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 57
+  },
+  {
+   "file": "assets/dishes/t-yuzu-sorbet.jpg",
+   "name": "T. Yuzu Sorbet",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/coconut-ice-cream.jpg",
+   "name": "Coconut Ice Cream",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 70
+  },
+  {
+   "file": "assets/dishes/peach-ice-cream.jpg",
+   "name": "Peach Ice Cream",
+   "pathway": "RESTORE",
+   "grade": "backdrop",
+   "lum": 44
+  },
+  {
+   "file": "assets/dishes/mango-ice-creams.jpg",
+   "name": "Mango Ice creams",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 43
+  },
+  {
+   "file": "assets/dishes/pineaple-ice-cream.jpg",
+   "name": "Pineaple Ice Cream",
+   "pathway": "ALIVE",
+   "grade": "backdrop",
+   "lum": 22
+  },
+  {
+   "file": "assets/dishes/bluberries-ice-cream.jpg",
+   "name": "Bluberries Ice cream",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 26
+  },
+  {
+   "file": "assets/dishes/ginger-lemongrass-ice-cream.jpg",
+   "name": "Ginger lemongrass Ice cream",
+   "pathway": "DEFENSE",
+   "grade": "backdrop",
+   "lum": 41
+  },
+  {
+   "file": "assets/dishes/black-figs-ice-cream.jpg",
+   "name": "Black Figs Ice cream",
+   "pathway": "LONGEVITY",
+   "grade": "backdrop",
+   "lum": 49
+  },
+  {
+   "file": "assets/dishes/banana-ice-cream-with-pecans-and-chocolate-chips.jpg",
+   "name": "Banana Ice Cream with Pecans and Chocolate Chips",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 33
+  },
+  {
+   "file": "assets/dishes/dairy-free-vanilla-coconut-ice-cream.jpg",
+   "name": "Dairy Free Vanilla Coconut ice cream",
+   "pathway": "HARMONY",
+   "grade": "backdrop",
+   "lum": 31
+  },
+  {
+   "file": "assets/dishes/avo-ice-cream.jpg",
+   "name": "Avo Ice cream",
+   "pathway": "PURIFY",
+   "grade": "backdrop",
+   "lum": 34
+  },
+  {
+   "file": "assets/dishes/chocolate-ice-cream.jpg",
+   "name": "Chocolate ice cream",
+   "pathway": "FORCE",
+   "grade": "backdrop",
+   "lum": 36
+  },
+  {
+   "file": "assets/dishes/lemongrass-frozen-yoghurt.jpg",
+   "name": "Lemongrass Frozen Yoghurt",
+   "pathway": "CLARITY",
+   "grade": "backdrop",
+   "lum": 44
+  }
+ ]
+}
